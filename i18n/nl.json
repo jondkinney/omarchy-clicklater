@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Klikt na een vertraging op de plek van de muisaanwijzer",
+  "panel.delayHeader": "Vertraging in seconden",
+  "panel.countdown": {
+    "one": "Klikken over %1 seconde",
+    "other": "Klikken over %1 seconden"
+  },
+  "panel.hint": "Zet de muisaanwijzer op wat aangeklikt moet worden.",
+  "panel.cancel": "Annuleren",
+  "panel.clicked": "Geklikt om %1.",
+  "panel.failed": "Kon de klik niet naar het bureaublad sturen."
+}

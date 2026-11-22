@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Hace clic donde está el puntero después de un retraso",
+  "panel.delayHeader": "Retraso en segundos",
+  "panel.countdown": {
+    "one": "Hacer clic en %1 segundo",
+    "many": "Hacer clic en %1 segundos",
+    "other": "Hacer clic en %1 segundos"
+  },
+  "panel.hint": "Coloca el puntero donde quieras hacer clic.",
+  "panel.cancel": "Cancelar",
+  "panel.clicked": "Se hizo clic a las %1.",
+  "panel.failed": "No se pudo enviar el clic al escritorio."
+}

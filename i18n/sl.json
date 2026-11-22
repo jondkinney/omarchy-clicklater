@@ -1,0 +1,14 @@
+{
+  "panel.tagline": "Po zakasnitvi klikne tam, kjer je kazalec",
+  "panel.delayHeader": "Zakasnitev v sekundah",
+  "panel.countdown": {
+    "one": "Klikni čez %1 sekundo",
+    "two": "Klikni čez %1 sekundi",
+    "few": "Klikni čez %1 sekunde",
+    "other": "Klikni čez %1 sekund"
+  },
+  "panel.hint": "Postavite kazalec na tisto, kar je treba klikniti.",
+  "panel.cancel": "Prekliči",
+  "panel.clicked": "Kliknjeno ob %1.",
+  "panel.failed": "Klika ni bilo mogoče poslati namizju."
+}

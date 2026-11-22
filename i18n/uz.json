@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Kechikishdan soʻng koʻrsatkich turgan joyni bosadi",
+  "panel.delayHeader": "Kechikish (soniya)",
+  "panel.countdown": {
+    "one": "%1 soniyadan keyin bosish",
+    "other": "%1 soniyadan keyin bosish"
+  },
+  "panel.hint": "Koʻrsatkichni bosilishi kerak boʻlgan joyga qoʻying.",
+  "panel.cancel": "Bekor qilish",
+  "panel.clicked": "Soat %1 da bosildi.",
+  "panel.failed": "Bosishni ish stoliga yuborib boʻlmadi."
+}

@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Noklikšķina tur, kur atrodas rādītājs, pēc aizkaves",
+  "panel.delayHeader": "Aizkave sekundēs",
+  "panel.countdown": {
+    "zero": "Noklikšķināt pēc %1 sekundēm",
+    "one": "Noklikšķināt pēc %1 sekundes",
+    "other": "Noklikšķināt pēc %1 sekundēm"
+  },
+  "panel.hint": "Novieto rādītāju uz tā, uz kā jānoklikšķina.",
+  "panel.cancel": "Atcelt",
+  "panel.clicked": "Noklikšķināts plkst. %1.",
+  "panel.failed": "Neizdevās nosūtīt klikšķi darbvirsmai."
+}

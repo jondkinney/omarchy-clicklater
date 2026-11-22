@@ -1,0 +1,9 @@
+{
+  "panel.tagline": "Click where the pointer is after a delay",
+  "panel.delayHeader": "Delay in seconds",
+  "panel.countdown": { "one": "Click in %1 second", "other": "Click in %1 seconds" },
+  "panel.hint": "Put the pointer on what to click.",
+  "panel.cancel": "Cancel",
+  "panel.clicked": "Clicked at %1.",
+  "panel.failed": "Could not send the click to the desktop."
+}

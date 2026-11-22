@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "Klik di tempat penuding berada selepas lengah",
+  "panel.delayHeader": "Lengah dalam saat",
+  "panel.countdown": {
+    "other": "Klik dalam %1 saat"
+  },
+  "panel.hint": "Letakkan penuding pada perkara yang hendak diklik.",
+  "panel.cancel": "Batal",
+  "panel.clicked": "Diklik pada pukul %1.",
+  "panel.failed": "Tidak dapat menghantar klik ke desktop."
+}

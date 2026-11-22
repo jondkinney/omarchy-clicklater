@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Bofya mahali kiashiria kilipo baada ya ucheleweshaji",
+  "panel.delayHeader": "Ucheleweshaji kwa sekunde",
+  "panel.countdown": {
+    "one": "Bofya baada ya sekunde %1",
+    "other": "Bofya baada ya sekunde %1"
+  },
+  "panel.hint": "Weka kiashiria juu ya unachotaka kubofya.",
+  "panel.cancel": "Ghairi",
+  "panel.clicked": "Imebofywa saa %1.",
+  "panel.failed": "Imeshindwa kutuma mbofyo kwa desktopu."
+}

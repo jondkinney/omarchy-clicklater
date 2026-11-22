@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Klik na mjestu pokazivača nakon odgode",
+  "panel.delayHeader": "Odgoda u sekundama",
+  "panel.countdown": {
+    "one": "Klikni za %1 sekundu",
+    "few": "Klikni za %1 sekunde",
+    "other": "Klikni za %1 sekundi"
+  },
+  "panel.hint": "Postavite pokazivač na ono što treba kliknuti.",
+  "panel.cancel": "Odustani",
+  "panel.clicked": "Kliknuto u %1.",
+  "panel.failed": "Nije moguće poslati klik radnoj površini."
+}

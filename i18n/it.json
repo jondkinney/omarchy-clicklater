@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Fa clic dove si trova il puntatore dopo un ritardo",
+  "panel.delayHeader": "Ritardo in secondi",
+  "panel.countdown": {
+    "one": "Fai clic tra %1 secondo",
+    "many": "Fai clic tra %1 secondi",
+    "other": "Fai clic tra %1 secondi"
+  },
+  "panel.hint": "Posiziona il puntatore dove vuoi fare clic.",
+  "panel.cancel": "Annulla",
+  "panel.clicked": "Clic eseguito alle %1.",
+  "panel.failed": "Impossibile inviare il clic al desktop."
+}

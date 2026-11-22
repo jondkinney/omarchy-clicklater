@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "Nhấp tại vị trí con trỏ sau một khoảng trễ",
+  "panel.delayHeader": "Độ trễ (giây)",
+  "panel.countdown": {
+    "other": "Nhấp sau %1 giây"
+  },
+  "panel.hint": "Đặt con trỏ vào chỗ cần nhấp.",
+  "panel.cancel": "Hủy",
+  "panel.clicked": "Đã nhấp lúc %1.",
+  "panel.failed": "Không thể gửi cú nhấp tới desktop."
+}

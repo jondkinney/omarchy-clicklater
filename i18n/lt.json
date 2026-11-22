@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Spustelėti ten, kur yra žymeklis, po delsos",
+  "panel.delayHeader": "Delsa sekundėmis",
+  "panel.countdown": {
+    "one": "Spustelėti po %1 sekundės",
+    "few": "Spustelėti po %1 sekundžių",
+    "other": "Spustelėti po %1 sekundžių"
+  },
+  "panel.hint": "Užveskite žymeklį ant to, ką reikia spustelėti.",
+  "panel.cancel": "Atšaukti",
+  "panel.clicked": "Spustelėta %1.",
+  "panel.failed": "Nepavyko nusiųsti spustelėjimo darbalaukiui."
+}

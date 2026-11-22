@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jondkinney.clicklater",
+  "name": "Click Later",
+  "version": "0.1.0",
+  "author": "Jon Kinney",
+  "license": "MIT",
+  "description": "Click where the pointer is after a delay. Pick 5 to 120 seconds, park the pointer on a button, and walk away: the bar counts down, then sends one left click.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "Click Later",
+    "description": "Left-click to pick a delay, right-click to start the usual one. The icon counts down in the bar, then clicks wherever the pointer is.",
+    "category": "Desktop",
+    "aliases": ["clicklater", "click later", "delayed click", "auto click", "countdown"],
+    "defaultSection": "right",
+    "allowMultiple": false,
+    "defaults": {
+      "quickDelay": 30
+    },
+    "schema": [
+      {
+        "key": "quickDelay",
+        "type": "integer",
+        "label": "Right-click delay (seconds)",
+        "description": "The delay a right-click on the icon starts, and the one the panel opens on.",
+        "min": 1,
+        "max": 600,
+        "step": 5,
+        "defaultValue": 30
+      }
+    ]
+  }
+}

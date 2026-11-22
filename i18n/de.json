@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Nach einer Verzögerung dort klicken, wo der Mauszeiger ist",
+  "panel.delayHeader": "Verzögerung in Sekunden",
+  "panel.countdown": {
+    "one": "In %1 Sekunde klicken",
+    "other": "In %1 Sekunden klicken"
+  },
+  "panel.hint": "Setze den Mauszeiger auf das, was angeklickt werden soll.",
+  "panel.cancel": "Abbrechen",
+  "panel.clicked": "Um %1 geklickt.",
+  "panel.failed": "Der Klick konnte nicht an den Desktop gesendet werden."
+}

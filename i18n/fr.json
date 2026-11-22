@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Cliquer à l'emplacement du pointeur après un délai",
+  "panel.delayHeader": "Délai en secondes",
+  "panel.countdown": {
+    "one": "Cliquer dans %1 seconde",
+    "many": "Cliquer dans %1 de secondes",
+    "other": "Cliquer dans %1 secondes"
+  },
+  "panel.hint": "Placez le pointeur sur l'élément à cliquer.",
+  "panel.cancel": "Annuler",
+  "panel.clicked": "Clic effectué à %1.",
+  "panel.failed": "Impossible d'envoyer le clic au bureau."
+}

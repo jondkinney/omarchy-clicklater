@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Bir gecikmeden sonra işaretçinin bulunduğu yere tıklar",
+  "panel.delayHeader": "Gecikme (saniye)",
+  "panel.countdown": {
+    "one": "%1 saniye sonra tıkla",
+    "other": "%1 saniye sonra tıkla"
+  },
+  "panel.hint": "İşaretçiyi tıklanacak yerin üzerine getirin.",
+  "panel.cancel": "İptal",
+  "panel.clicked": "Tıklandı: %1.",
+  "panel.failed": "Tıklama masaüstüne gönderilemedi."
+}

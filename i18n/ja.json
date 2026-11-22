@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "一定時間後にマウスポインタの位置をクリック",
+  "panel.delayHeader": "遅延（秒）",
+  "panel.countdown": {
+    "other": "%1 秒後にクリック"
+  },
+  "panel.hint": "クリックする場所にマウスポインタを置いてください。",
+  "panel.cancel": "キャンセル",
+  "panel.clicked": "%1 にクリックしました。",
+  "panel.failed": "クリックをデスクトップに送信できませんでした。"
+}

@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "Klik di posisi penunjuk setelah tundaan",
+  "panel.delayHeader": "Tundaan dalam detik",
+  "panel.countdown": {
+    "other": "Klik dalam %1 detik"
+  },
+  "panel.hint": "Letakkan penunjuk pada yang ingin diklik.",
+  "panel.cancel": "Batal",
+  "panel.clicked": "Diklik pukul %1.",
+  "panel.failed": "Tidak dapat mengirim klik ke desktop."
+}

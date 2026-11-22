@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Dă clic acolo unde se află indicatorul, după o întârziere",
+  "panel.delayHeader": "Întârziere în secunde",
+  "panel.countdown": {
+    "one": "Clic peste %1 secundă",
+    "few": "Clic peste %1 secunde",
+    "other": "Clic peste %1 de secunde"
+  },
+  "panel.hint": "Pune indicatorul acolo unde vrei să se dea clic.",
+  "panel.cancel": "Anulează",
+  "panel.clicked": "S-a dat clic la %1.",
+  "panel.failed": "Nu s-a putut trimite clicul către desktop."
+}

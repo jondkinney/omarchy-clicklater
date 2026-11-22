@@ -1,0 +1,15 @@
+{
+  "panel.tagline": "Cliceáil san áit a bhfuil an pointeoir tar éis moille",
+  "panel.delayHeader": "Moill i soicindí",
+  "panel.countdown": {
+    "one": "Cliceáil i gceann %1 soicind",
+    "two": "Cliceáil i gceann %1 shoicind",
+    "few": "Cliceáil i gceann %1 shoicind",
+    "many": "Cliceáil i gceann %1 soicind",
+    "other": "Cliceáil i gceann %1 soicind"
+  },
+  "panel.hint": "Cuir an pointeoir ar an rud atá le cliceáil.",
+  "panel.cancel": "Cealaigh",
+  "panel.clicked": "Cliceáladh ag %1.",
+  "panel.failed": "Níorbh fhéidir an cliceáil a sheoladh chuig an deasc."
+}

@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Smellir þar sem bendillinn er eftir töf",
+  "panel.delayHeader": "Töf í sekúndum",
+  "panel.countdown": {
+    "one": "Smella eftir %1 sekúndu",
+    "other": "Smella eftir %1 sekúndur"
+  },
+  "panel.hint": "Settu bendilinn á það sem á að smella á.",
+  "panel.cancel": "Hætta við",
+  "panel.clicked": "Smellt kl. %1.",
+  "panel.failed": "Ekki tókst að senda smellinn til skjáborðsins."
+}

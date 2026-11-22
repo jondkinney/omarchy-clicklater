@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "延遲後在指標所在位置點擊",
+  "panel.delayHeader": "延遲（秒）",
+  "panel.countdown": {
+    "other": "%1 秒後點擊"
+  },
+  "panel.hint": "將滑鼠指標放在要點擊的位置。",
+  "panel.cancel": "取消",
+  "panel.clicked": "已於 %1 點擊。",
+  "panel.failed": "無法將點擊傳送到桌面。"
+}

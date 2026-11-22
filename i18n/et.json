@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Klõpsab pärast viivitust seal, kus on hiirekursor",
+  "panel.delayHeader": "Viivitus sekundites",
+  "panel.countdown": {
+    "one": "Klõpsa %1 sekundi pärast",
+    "other": "Klõpsa %1 sekundi pärast"
+  },
+  "panel.hint": "Pane hiirekursor sinna, kuhu tuleb klõpsata.",
+  "panel.cancel": "Loobu",
+  "panel.clicked": "Klõpsati kell %1.",
+  "panel.failed": "Klõpsu ei saanud töölauale saata."
+}

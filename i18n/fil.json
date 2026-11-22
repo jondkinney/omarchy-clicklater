@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Mag-click kung nasaan ang pointer pagkatapos ng delay",
+  "panel.delayHeader": "Delay sa segundo",
+  "panel.countdown": {
+    "one": "I-click pagkalipas ng %1 segundo",
+    "other": "I-click pagkalipas ng %1 segundo"
+  },
+  "panel.hint": "Ilagay ang pointer sa dapat i-click.",
+  "panel.cancel": "Kanselahin",
+  "panel.clicked": "Na-click noong %1.",
+  "panel.failed": "Hindi maipadala ang click sa desktop."
+}

@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Klicka där pekaren är efter en fördröjning",
+  "panel.delayHeader": "Fördröjning i sekunder",
+  "panel.countdown": {
+    "one": "Klicka om %1 sekund",
+    "other": "Klicka om %1 sekunder"
+  },
+  "panel.hint": "Placera pekaren på det som ska klickas på.",
+  "panel.cancel": "Avbryt",
+  "panel.clicked": "Klickade kl. %1.",
+  "panel.failed": "Kunde inte skicka klicket till skrivbordet."
+}

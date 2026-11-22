@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Napsauttaa osoittimen kohdalta viiveen jälkeen",
+  "panel.delayHeader": "Viive sekunteina",
+  "panel.countdown": {
+    "one": "Napsauta %1 sekunnin kuluttua",
+    "other": "Napsauta %1 sekunnin kuluttua"
+  },
+  "panel.hint": "Vie osoitin napsautettavan kohteen päälle.",
+  "panel.cancel": "Peruuta",
+  "panel.clicked": "Napsautettu klo %1.",
+  "panel.failed": "Napsautusta ei voitu lähettää työpöydälle."
+}

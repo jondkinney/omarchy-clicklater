@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Fa clic on hi ha el punter després d'un retard",
+  "panel.delayHeader": "Retard en segons",
+  "panel.countdown": {
+    "one": "Fes clic d'aquí a %1 segon",
+    "many": "Fes clic d'aquí a %1 segons",
+    "other": "Fes clic d'aquí a %1 segons"
+  },
+  "panel.hint": "Posa el punter on vulguis fer clic.",
+  "panel.cancel": "Cancel·la",
+  "panel.clicked": "S'ha fet clic a les %1.",
+  "panel.failed": "No s'ha pogut enviar el clic a l'escriptori."
+}

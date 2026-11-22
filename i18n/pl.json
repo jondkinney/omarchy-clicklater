@@ -1,0 +1,14 @@
+{
+  "panel.tagline": "Klika po opóźnieniu tam, gdzie jest wskaźnik",
+  "panel.delayHeader": "Opóźnienie w sekundach",
+  "panel.countdown": {
+    "one": "Kliknij za %1 sekundę",
+    "few": "Kliknij za %1 sekundy",
+    "many": "Kliknij za %1 sekund",
+    "other": "Kliknij za %1 sekundy"
+  },
+  "panel.hint": "Ustaw wskaźnik na tym, co ma zostać kliknięte.",
+  "panel.cancel": "Anuluj",
+  "panel.clicked": "Kliknięto o %1.",
+  "panel.failed": "Nie udało się wysłać kliknięcia do pulpitu."
+}

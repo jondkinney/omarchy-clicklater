@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Po oneskorení klikne tam, kde je ukazovateľ",
+  "panel.delayHeader": "Oneskorenie v sekundách",
+  "panel.countdown": {
+    "one": "Kliknúť o %1 sekundu",
+    "few": "Kliknúť o %1 sekundy",
+    "other": "Kliknúť o %1 sekúnd"
+  },
+  "panel.hint": "Umiestnite ukazovateľ na to, na čo sa má kliknúť.",
+  "panel.cancel": "Zrušiť",
+  "panel.clicked": "Kliknuté o %1.",
+  "panel.failed": "Kliknutie sa nepodarilo odoslať na plochu."
+}

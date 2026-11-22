@@ -1,0 +1,11 @@
+{
+  "panel.tagline": "延迟后在指针所在位置点击",
+  "panel.delayHeader": "延迟（秒）",
+  "panel.countdown": {
+    "other": "%1 秒后点击"
+  },
+  "panel.hint": "将鼠标指针放在要点击的位置。",
+  "panel.cancel": "取消",
+  "panel.clicked": "已于 %1 点击。",
+  "panel.failed": "无法将点击发送到桌面。"
+}

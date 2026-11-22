@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Kattintás az egérmutató helyén, késleltetés után",
+  "panel.delayHeader": "Késleltetés másodpercben",
+  "panel.countdown": {
+    "one": "Kattintás %1 másodperc múlva",
+    "other": "Kattintás %1 másodperc múlva"
+  },
+  "panel.hint": "Vidd az egérmutatót arra, amire kattintani kell.",
+  "panel.cancel": "Mégse",
+  "panel.clicked": "Kattintás ideje: %1.",
+  "panel.failed": "Nem sikerült elküldeni a kattintást az asztalnak."
+}

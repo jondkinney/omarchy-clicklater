@@ -1,0 +1,12 @@
+{
+  "panel.tagline": "Klik der, hvor markøren er, efter en forsinkelse",
+  "panel.delayHeader": "Forsinkelse i sekunder",
+  "panel.countdown": {
+    "one": "Klik om %1 sekund",
+    "other": "Klik om %1 sekunder"
+  },
+  "panel.hint": "Placer markøren på det, der skal klikkes på.",
+  "panel.cancel": "Annuller",
+  "panel.clicked": "Klikkede kl. %1.",
+  "panel.failed": "Kunne ikke sende klikket til skrivebordet."
+}

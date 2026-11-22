@@ -1,0 +1,13 @@
+{
+  "panel.tagline": "Clica onde está o ponteiro após um atraso",
+  "panel.delayHeader": "Atraso em segundos",
+  "panel.countdown": {
+    "one": "Clicar daqui a %1 segundo",
+    "many": "Clicar daqui a %1 segundos",
+    "other": "Clicar daqui a %1 segundos"
+  },
+  "panel.hint": "Coloca o ponteiro onde queres clicar.",
+  "panel.cancel": "Cancelar",
+  "panel.clicked": "Clique efetuado às %1.",
+  "panel.failed": "Não foi possível enviar o clique para o ambiente de trabalho."
+}
