@@ -87,6 +87,12 @@ Panel {
     function onAboutToClick() { root.close() }
   }
 
+  // A countdown lasts only while an icon is on a bar, so each one says when
+  // it arrives and when it goes. Disabling or removing the plugin tears the
+  // icon down, and that cancels a countdown that is still running.
+  Component.onCompleted: ClickLaterState.attach(root)
+  Component.onDestruction: ClickLaterState.detach(root)
+
   visible: true
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight

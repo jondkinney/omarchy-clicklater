@@ -8,6 +8,11 @@ import qs.Commons as Commons
 // widget once per screen, so everything that must exist exactly once lives
 // here instead: the timer, the click itself, the strings, and the
 // `clicklater` IPC target.
+//
+// The shell keeps a singleton for as long as it runs, long after the plugin
+// that loaded it is disabled or removed. So this one does nothing on its own:
+// it counts down, clicks, and answers `clicklater` only while an icon is on a
+// bar (see `icons`).
 Singleton {
   id: state
 
@@ -30,6 +35,28 @@ Singleton {
 
   property alias strings: catalog
 
+  // The Click Later icons on the bars right now. Each tells us when it is
+  // built and when it is torn down (Widget.qml). An icon is how a countdown is
+  // seen and cancelled, so a countdown lasts only as long as there is one:
+  // when the last goes (the plugin was disabled or removed, or the widget was
+  // taken off the bar) the countdown is cancelled then and there, and none
+  // can start until an icon is back.
+  property var icons: []
+  readonly property bool shown: icons.length > 0
+
+  function attach(icon) {
+    if (icons.indexOf(icon) === -1) icons = icons.concat([icon])
+  }
+
+  function detach(icon) {
+    icons = icons.filter(function(other) { return other !== icon })
+    if (shown) return
+    if (cancel()) console.warn("clicklater: the countdown was cancelled, its icon is no longer on a bar")
+    total = 0
+    outcome = ""
+    clickedAt = null
+  }
+
   // Sent shortly before the click so every icon closes its panel. An open
   // panel covers the whole screen and would take the click itself.
   signal aboutToClick()
@@ -37,6 +64,7 @@ Singleton {
   readonly property int announceLeadMs: 600
 
   function start(seconds) {
+    if (!shown) return false
     var whole = Math.round(Number(seconds))
     if (!isFinite(whole) || whole < 1) return false
     total = Math.min(whole, maxDelay)
@@ -85,8 +113,9 @@ Singleton {
   // the helper's exit and the watchdog cannot both report the same click.
   property bool clickPending: false
 
+  // The last check before a click goes out: never without an icon on a bar.
   function click() {
-    if (clickPending) return
+    if (!shown || clickPending) return
     clickPending = true
     watchdog.restart()
     clicker.running = true
@@ -117,7 +146,7 @@ Singleton {
   Timer {
     interval: 100
     repeat: true
-    running: state.counting
+    running: state.counting && state.shown
     onTriggered: state.tick()
   }
 
@@ -149,8 +178,11 @@ Singleton {
 
   // Start and stop from a terminal or a key binding:
   //   omarchy-shell clicklater start 30
+  // Off while no icon is on a bar, so a disabled plugin has no `clicklater`
+  // target at all, the same as one the shell never loaded.
   IpcHandler {
     target: "clicklater"
+    enabled: state.shown
 
     function start(seconds: int): string {
       return state.start(seconds) ? "counting " + state.total : "invalid delay"

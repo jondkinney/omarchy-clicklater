@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.jondkinney.clicklater",
   "name": "Click Later",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Jon Kinney",
   "license": "MIT",
   "description": "Click where the pointer is after a delay. Pick 5 to 120 seconds, park the pointer on a button, and walk away: the bar counts down, then sends one left click.",

@@ -36,6 +36,8 @@ omarchy-shell clicklater status       # JSON: counting, remaining, total, outcom
 omarchy-shell io.github.jondkinney.clicklater toggle   # open or close the picker
 ```
 
+These answer only while the icon is on a bar. With the plugin disabled there is no `clicklater` target, so nothing can start a countdown that could not be seen.
+
 To start a countdown from the keyboard, add a binding to `~/.config/hypr/bindings.lua` on any combination you have free:
 
 ```lua
@@ -65,7 +67,7 @@ The icon lands in the right section of the bar. Drag it wherever you like.
 omarchy plugin remove io.github.jondkinney.clicklater
 ```
 
-Nothing else is left behind: the plugin keeps no state file and changes no configuration.
+A countdown that is running is cancelled as the icon goes. Nothing else is left behind: the plugin keeps no state file and changes no configuration.
 
 ## What it does on your machine
 
@@ -78,6 +80,7 @@ Nothing else is left behind: the plugin keeps no state file and changes no confi
 
 - The click goes to whatever is under the pointer at zero. If another window opens there in the meantime, that window gets it.
 - The countdown lives in the shell. Restarting the shell cancels it.
+- A countdown lasts only while its icon is on a bar. Disabling or removing the plugin, or taking the icon off the bar, cancels it at once, and it does not come back if the icon does.
 - A locked screen takes the click instead of your window, so keep delays shorter than your lock timeout.
 - With more than one bar on screen, every Click Later icon shows the same countdown.
 - The panel follows the language picked under Setup > Language. All 50 of Omarchy's languages are included.
@@ -85,9 +88,11 @@ Nothing else is left behind: the plugin keeps no state file and changes no confi
 ## Development
 
 ```bash
-python3 -m unittest discover tests    # click.py against a pretend compositor
+python3 -m unittest discover tests
 omarchy plugin validate .
 ```
+
+The tests cover two things. `test_click.py` runs `click.py` against a pretend compositor and checks the bytes it sends. `test_countdown.py` loads the real widget into a bare Quickshell inside a private headless `sway`, takes the icon away mid-countdown the way disabling the plugin does, and counts the clicks that go out (none). It needs `sway` installed and is skipped without it.
 
 `Widget.qml` is the icon and its panel, `ClickLaterState.qml` is the single countdown every icon shares, and `click.py` sends the click. Strings live in `i18n/`, one file per language. `preview.png` is rendered from `design/preview.html`, whose two panel pictures are real captures of the plugin:
 
